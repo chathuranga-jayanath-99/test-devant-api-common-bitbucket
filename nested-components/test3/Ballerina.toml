@@ -1,0 +1,8 @@
+[package]
+org = "chathurangaj"
+name = "test3"
+version = "0.1.0"
+title = "test3"
+
+[build-options]
+sticky = true
